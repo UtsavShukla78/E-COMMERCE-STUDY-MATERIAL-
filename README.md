@@ -1,4 +1,4 @@
-# Inkwell & Co. — AI-integrated storefront prototype
+# Inkwell & Co.
 
 A small stationery shop (pens, ink, notebooks) with AI features 0nly frontend
 
